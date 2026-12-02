@@ -1,9 +1,20 @@
-import React, { useState } from 'react';
-import { Menu, X, BookOpen, Compass, HeartHandshake, Phone, ArrowRight } from 'lucide-react';
-import { libraryData } from '../data/libraryData';
+import React, { useState, useEffect } from 'react';
+import { Menu, X, BookOpen, HeartHandshake } from 'lucide-react';
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
+  const [isScrolled, setIsScrolled] = useState(false);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      setIsScrolled(window.scrollY > 80);
+    };
+    handleScroll();
+    window.addEventListener('scroll', handleScroll, { passive: true });
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
+
+  const solidHeader = isScrolled || isOpen;
 
   const navLinks = [
     { name: 'Inicio', href: '#inicio' },
@@ -17,8 +28,8 @@ export default function Navbar() {
   ];
 
   return (
-    <header className="navbar-wrapper">
-      <div className="inca-pattern-border"></div>
+    <header className={`navbar-wrapper ${solidHeader ? 'is-solid' : 'is-overlay'}`}>
+      {solidHeader && <div className="inca-pattern-border"></div>}
       <div className="container nav-content">
         <a href="#inicio" className="brand-logo">
           <div className="brand-icon">
@@ -82,12 +93,22 @@ export default function Navbar() {
 
       <style>{`
         .navbar-wrapper {
-          position: sticky;
+          position: fixed;
           top: 0;
+          left: 0;
+          right: 0;
           z-index: 100;
+          transition: background 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
+        }
+        .navbar-wrapper.is-overlay {
+          background: linear-gradient(180deg, rgba(14, 11, 9, 0.62) 0%, rgba(14, 11, 9, 0) 100%);
+          border-bottom: 1px solid transparent;
+        }
+        .navbar-wrapper.is-solid {
           background: rgba(252, 250, 247, 0.96);
           backdrop-filter: blur(8px);
           border-bottom: 1px solid var(--border-subtle);
+          box-shadow: 0 4px 20px rgba(28, 25, 23, 0.06);
         }
         .nav-content {
           display: flex;
@@ -120,6 +141,10 @@ export default function Navbar() {
           color: #1a1614;
           letter-spacing: 0.08em;
           line-height: 1.1;
+          transition: color 0.3s ease;
+        }
+        .is-overlay .brand-title {
+          color: #ffffff;
         }
         .brand-sub {
           font-size: 0.72rem;
@@ -127,6 +152,10 @@ export default function Navbar() {
           text-transform: uppercase;
           letter-spacing: 0.06em;
           font-weight: 500;
+          transition: color 0.3s ease;
+        }
+        .is-overlay .brand-sub {
+          color: rgba(255, 255, 255, 0.78);
         }
         .desktop-menu {
           display: none;
@@ -149,17 +178,34 @@ export default function Navbar() {
           position: relative;
           padding: 0.25rem 0;
         }
+        .is-overlay .nav-link {
+          color: rgba(255, 255, 255, 0.9);
+        }
         .nav-link:hover {
           color: var(--primary-andina);
+        }
+        .is-overlay .nav-link:hover {
+          color: #fbbf24;
         }
         .nav-cta {
           padding: 0.65rem 1.25rem;
           font-size: 0.88rem;
           margin-left: 0.5rem;
         }
+        .is-overlay .nav-cta {
+          background: rgba(245, 158, 11, 0.92);
+          box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+        }
+        .is-overlay .nav-cta:hover {
+          background: #d97706;
+        }
         .mobile-toggle {
           color: var(--text-dark);
           padding: 0.5rem;
+          transition: color 0.3s ease;
+        }
+        .is-overlay .mobile-toggle {
+          color: #ffffff;
         }
         .mobile-menu {
           background: #ffffff;

@@ -4,7 +4,7 @@ import { libraryData } from '../data/libraryData';
 
 export default function Hero() {
   return (
-    <section id="inicio" className="hero-section">
+    <section id="presentacion" className="hero-section">
       <div className="container hero-container">
         <div className="hero-content">
           <div className="section-tag">

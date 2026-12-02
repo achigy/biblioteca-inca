@@ -1,5 +1,6 @@
 import React from 'react';
 import Navbar from './components/Navbar';
+import HeroCover from './components/HeroCover';
 import Hero from './components/Hero';
 import About from './components/About';
 import Heritage from './components/Heritage';
@@ -17,7 +18,10 @@ function App() {
         <Navbar />
 
         <main>
-          {/* 01 · Inicio */}
+          {/* 00 · Portada animada a pantalla completa */}
+          <HeroCover />
+
+          {/* 01 · Presentación e Indicadores */}
           <Hero />
 
           {/* 02 · Nosotros e Historia */}
