@@ -6,20 +6,21 @@
  *
  * Puedes agregar, quitar o editar los textos de cada diapositiva libremente.
  */
+import { imagenes } from '../assets/imagenes';
 export const heroSlides = [
   {
     id: 1,
     location: 'Cochabamba · Bolivia',
     titleLine1: 'BIBLIOTECA',
     titleLine2: 'INCA',
-    cardTitle: 'BIBLIOTECA\nINCA',
+    cardTitle: 'NUESTRO\nESPACIO',
     description:
       'Más de cuatro décadas custodiando el pensamiento, la literatura y la memoria viva de las culturas andinas desde el corazón de Bolivia.',
     ctaText: 'EXPLORAR PATRIMONIO',
     ctaHref: '#patrimonio',
     // 👇 Reemplaza este link por el path de tu imagen
     image:
-      'https://images.unsplash.com/photo-1513705215874-6888a1801116?auto=format&fit=crop&w=1600&q=85',
+      imagenes.portadaAmbientes,
   },
   {
     id: 2,
