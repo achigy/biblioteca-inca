@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Menu, X, BookOpen, HeartHandshake } from 'lucide-react';
 
-export default function Navbar() {
+export default function Navbar({ currentPage = 'home' }) {
   const [isOpen, setIsOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
 
@@ -12,12 +12,13 @@ export default function Navbar() {
     handleScroll();
     window.addEventListener('scroll', handleScroll, { passive: true });
     return () => window.removeEventListener('scroll', handleScroll);
-  }, []);
+  }, [currentPage]);
 
   const solidHeader = isScrolled || isOpen;
 
   const navLinks = [
     { name: 'Inicio', href: '#inicio' },
+    { name: 'Espacios', href: '#/espacios', page: 'espacios' },
     { name: 'Nosotros', href: '#nosotros' },
     { name: 'Patrimonio', href: '#patrimonio' },
     { name: 'Cultura', href: '#cultura' },
@@ -44,7 +45,11 @@ export default function Navbar() {
         {/* Menú Desktop */}
         <nav className="desktop-menu">
           {navLinks.map((link) => (
-            <a key={link.name} href={link.href} className="nav-link">
+            <a
+              key={link.name}
+              href={link.href}
+              className={`nav-link ${link.page && link.page === currentPage ? 'is-current' : ''}`}
+            >
               {link.name}
             </a>
           ))}
@@ -160,7 +165,7 @@ export default function Navbar() {
         .desktop-menu {
           display: none;
           align-items: center;
-          gap: 1.35rem;
+          gap: 1.15rem;
         }
         @media (min-width: 1024px) {
           .desktop-menu {
@@ -181,10 +186,12 @@ export default function Navbar() {
         .is-overlay .nav-link {
           color: rgba(255, 255, 255, 0.9);
         }
-        .nav-link:hover {
+        .nav-link:hover,
+        .nav-link.is-current {
           color: var(--primary-andina);
         }
-        .is-overlay .nav-link:hover {
+        .is-overlay .nav-link:hover,
+        .is-overlay .nav-link.is-current {
           color: #fbbf24;
         }
         .nav-cta {

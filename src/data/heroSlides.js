@@ -17,7 +17,7 @@ export const heroSlides = [
     description:
       'Más de cuatro décadas custodiando el pensamiento, la literatura y la memoria viva de las culturas andinas desde el corazón de Bolivia.',
     ctaText: 'EXPLORAR PATRIMONIO',
-    ctaHref: '#patrimonio',
+    ctaHref: '#/espacios',
     // 👇 Reemplaza este link por el path de tu imagen
     image:
       imagenes.portadaAmbientes,

@@ -38,6 +38,7 @@ export default function Footer() {
             <span className="footer-col-title font-display">SECCIONES</span>
             <div className="footer-nav">
               <a href="#inicio">Inicio</a>
+              <a href="#/espacios">Nuestros Espacios</a>
               <a href="#nosotros">Nosotros e Historia</a>
               <a href="#patrimonio">Patrimonio (+300.000 libros)</a>
               <a href="#cultura">Actividades Culturales</a>
