@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Menu, X, BookOpen, HeartHandshake } from 'lucide-react';
+import logo from '../assets/fotos/logo.svg';
 
 export default function Navbar({ currentPage = 'home' }) {
   const [isOpen, setIsOpen] = useState(false);
@@ -18,13 +19,13 @@ export default function Navbar({ currentPage = 'home' }) {
 
   const navLinks = [
     { name: 'Inicio', href: '#inicio' },
-    { name: 'Espacios', href: '#/espacios', page: 'espacios' },
-    { name: 'Nosotros', href: '#nosotros' },
-    { name: 'Patrimonio', href: '#patrimonio' },
-    { name: 'Cultura', href: '#cultura' },
+    //{ name: 'Espacios', href: '#/espacios', page: 'espacios' },
+    { name: 'Quienes Somos', href: '#nosotros' },
+    //{ name: 'Patrimonio', href: '#patrimonio' },
+    { name: 'Proyectos', href: '#cultura' },
     { name: 'Impacto Social', href: '#impacto' },
     { name: 'Librería', href: '#libreria' },
-    { name: 'Colabora', href: '#colabora' },
+    //{ name: 'Colabora', href: '#colabora' },
     { name: 'Contacto', href: '#contacto' },
   ];
 
@@ -34,11 +35,11 @@ export default function Navbar({ currentPage = 'home' }) {
       <div className="container nav-content">
         <a href="#inicio" className="brand-logo">
           <div className="brand-icon">
-            <BookOpen size={24} color="#fff" />
+            <img src={logo} />
           </div>
           <div className="brand-texts">
             <span className="brand-title font-display">BIBLIOTECA INCA</span>
-            <span className="brand-sub">Instituto de Cultura Andina</span>
+            <span className="brand-sub">Libros de herencia cultural</span>
           </div>
         </a>
 
@@ -106,14 +107,14 @@ export default function Navbar({ currentPage = 'home' }) {
           transition: background 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
         }
         .navbar-wrapper.is-overlay {
-          background: linear-gradient(180deg, rgba(14, 11, 9, 0.62) 0%, rgba(14, 11, 9, 0) 100%);
-          border-bottom: 1px solid transparent;
+          background: linear-gradient(180deg, rgba(227, 196, 141, 0.57) 0%, rgba(14, 11, 9, 0) 60%);
+          
         }
         .navbar-wrapper.is-solid {
           background: rgba(252, 250, 247, 0.96);
           backdrop-filter: blur(8px);
           border-bottom: 1px solid var(--border-subtle);
-          box-shadow: 0 4px 20px rgba(28, 25, 23, 0.06);
+          box-shadow: 0 4px 20px rgba(255, 252, 252, 0.06);
         }
         .nav-content {
           display: flex;
@@ -127,20 +128,14 @@ export default function Navbar({ currentPage = 'home' }) {
           gap: 0.85rem;
         }
         .brand-icon {
-          width: 44px;
-          height: 44px;
-          background: linear-gradient(135deg, var(--primary-andina) 0%, #b45309 100%);
-          border-radius: 12px;
-          display: flex;
-          align-items: center;
-          justify-content: center;
-          box-shadow: 0 4px 10px rgba(153, 59, 29, 0.25);
+          width: 150px;
         }
         .brand-texts {
           display: flex;
           flex-direction: column;
         }
         .brand-title {
+          font-family: 'Oswald', var(--font-display), sans-serif;
           font-weight: 800;
           font-size: 1.15rem;
           color: #1a1614;

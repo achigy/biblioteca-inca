@@ -142,12 +142,11 @@ export default function SpacesPage() {
         <div className="container spaces-hero-content">
           <a href="#inicio" className="spaces-back-link">
             <ArrowLeft size={16} />
-            <span>Volver a la portada</span>
           </a>
 
           <div className="spaces-eyebrow">
             <Compass size={14} />
-            <span>Recorrido por la Casona · Zona El Frutillar, Cochabamba</span>
+            {/*<span>Recorrido por la Casona · Zona El Frutillar, Cochabamba</span>*/}
           </div>
 
           <h1 className="spaces-hero-title">
@@ -363,7 +362,8 @@ export default function SpacesPage() {
           text-transform: uppercase;
           letter-spacing: 0.12em;
           color: #fbbf24;
-          margin-bottom: 0.85rem;
+          margin-bottom: 2px;
+          margin-left: 5px;
         }
         .spaces-hero-title {
           font-family: 'Oswald', var(--font-display), sans-serif;
@@ -428,7 +428,7 @@ export default function SpacesPage() {
 
         /* Listado de espacios */
         .spaces-list-section {
-          padding: 4.5rem 0;
+          padding: 1.5rem 0;
         }
         .spaces-list-container {
           display: flex;

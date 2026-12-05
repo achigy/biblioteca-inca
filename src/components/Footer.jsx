@@ -1,6 +1,7 @@
 import React from 'react';
 import { BookOpen, Heart, ArrowUp, ExternalLink } from 'lucide-react';
 import { libraryData } from '../data/libraryData';
+import logo from '../assets/fotos/logo.svg';
 
 export default function Footer() {
   const scrollToTop = () => {
@@ -15,14 +16,14 @@ export default function Footer() {
           <div className="footer-brand">
             <div className="brand-header">
               <div className="footer-icon">
-                <BookOpen size={24} color="#fff" />
+                <img src={logo} />
               </div>
               <div>
                 <h3 className="font-display" style={{ fontSize: '1.25rem', color: '#fff', letterSpacing: '0.08em' }}>
                   BIBLIOTECA INCA
                 </h3>
                 <span style={{ fontSize: '0.75rem', color: '#a8a29e', textTransform: 'uppercase' }}>
-                  Instituto de Cultura Andina
+                  Libros de herencia cultural
                 </span>
               </div>
             </div>
@@ -123,10 +124,10 @@ export default function Footer() {
           margin-bottom: 1.25rem;
         }
         .footer-icon {
-          width: 40px;
-          height: 40px;
+          width: 150px;
+          height: 80px;
           border-radius: 10px;
-          background: var(--primary-andina);
+          background: #faf1e4ff;
           display: flex;
           align-items: center;
           justify-content: center;

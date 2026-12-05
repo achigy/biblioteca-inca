@@ -65,7 +65,7 @@ export default function Hero() {
       <style>{`
         .hero-section {
           padding: 4rem 0 5rem 0;
-          background: linear-gradient(180deg, #fcfaf7 0%, #f7f2ea 100%);
+          background: linear-gradient(180deg, #fcfaf7ff 0%, #f7f2ea 100%);
           position: relative;
           overflow: hidden;
         }

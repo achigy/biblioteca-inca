@@ -16,7 +16,7 @@ export const heroSlides = [
     cardTitle: 'NUESTRO\nESPACIO',
     description:
       'Más de cuatro décadas custodiando el pensamiento, la literatura y la memoria viva de las culturas andinas desde el corazón de Bolivia.',
-    ctaText: 'EXPLORAR PATRIMONIO',
+    ctaText: 'EXPLORAR ESPACIOS',
     ctaHref: '#/espacios',
     // 👇 Reemplaza este link por el path de tu imagen
     image:
@@ -25,57 +25,57 @@ export const heroSlides = [
   {
     id: 2,
     location: 'Archivo Histórico · +300.000 Ejemplares',
-    titleLine1: 'MEMORIA',
-    titleLine2: 'ANDINA',
-    cardTitle: 'MEMORIA\nANDINA',
+    titleLine1: 'ACTIVIDADES',
+    titleLine2: 'CULTURALES',
+    cardTitle: 'Actividades\nCulturales',
     description:
       'Colecciones únicas de historia, filosofía, arte y letras reunidas para investigadores, estudiantes y amantes del libro latinoamericano.',
     ctaText: 'NUESTRA HISTORIA',
     ctaHref: '#nosotros',
     // 👇 Reemplaza este link por el path de tu imagen
     image:
-      'https://images.unsplash.com/photo-1572376819224-abcd703bf2bc?auto=format&fit=crop&w=1600&q=85',
+      imagenes.actividades5,
   },
   {
     id: 3,
     location: '6 Naciones · Bolivia, Perú, Ecuador, Colombia, Venezuela y Chile',
-    titleLine1: 'LEGADO',
-    titleLine2: 'CONTINENTAL',
-    cardTitle: 'LEGADO\nCONTINENTAL',
+    titleLine1: 'PRESENTACION',
+    titleLine2: 'DE LIBROS',
+    cardTitle: 'Presentación\nde Libros',
     description:
       'Un puente bibliográfico entre seis repúblicas hermanas, reconocido internacionalmente por el proyecto LARRP y universidades del mundo.',
     ctaText: 'VER COLECCIÓN',
     ctaHref: '#patrimonio',
     // 👇 Reemplaza este link por el path de tu imagen
     image:
-      'https://images.unsplash.com/photo-1770131748972-b1a08d57efbc?auto=format&fit=crop&w=1600&q=85',
+      imagenes.presentacionL1,
   },
   {
     id: 4,
     location: 'Cine, Libros y Diálogo · El Frutillar',
-    titleLine1: 'CULTURA',
-    titleLine2: 'VIVA',
-    cardTitle: 'CULTURA\nVIVA',
+    titleLine1: 'PROYECCIONES',
+    titleLine2: 'CINEMATOGRAFICAS',
+    cardTitle: 'Proyecciones\nCinematográficas',
     description:
       'Proyecciones cinematográficas, presentaciones de autores, encuentros de periodistas y actividades inmersivas abiertas a la comunidad.',
     ctaText: 'ACTIVIDADES CULTURALES',
     ctaHref: '#cultura',
     // 👇 Reemplaza este link por el path de tu imagen
     image:
-      'https://images.unsplash.com/photo-1762791111002-6e5f5544df0f?auto=format&fit=crop&w=1600&q=85',
+      imagenes.cine2,
   },
   {
     id: 5,
     location: 'Fundación 1985 · Don Alfredo Montalvo',
-    titleLine1: 'FUTURO',
-    titleLine2: 'COMPARTIDO',
-    cardTitle: 'FUTURO\nCOMPARTIDO',
+    titleLine1: 'ACTIVISMO',
+    titleLine2: 'SOCIAL',
+    cardTitle: 'ACTIVISMO\nSOCIAL',
     description:
       'Súmate mediante alianzas institucionales, voluntariado o donaciones para preservar y digitalizar este tesoro cultural para nuevas generaciones.',
     ctaText: 'APOYAR EL LEGADO',
     ctaHref: '#colabora',
     // 👇 Reemplaza este link por el path de tu imagen
     image:
-      'https://images.unsplash.com/photo-1769092992534-f2d0210162b9?auto=format&fit=crop&w=1600&q=85',
+      imagenes.actividades1,
   },
 ];
